@@ -1,9 +1,5 @@
-// Services — copy aligned to the resume.
-//
-// Static for now, declared as data so a `service` CPT swap later is a one-line change.
-// `workType` matches the WordPress work_type taxonomy, so "Selected work" is pulled
-// live from real posts instead of hardcoded slugs (several designed slugs don't exist
-// in WordPress — see design/HANDOFF.md §6).
+// Services — V8: Full Stack first, WordPress as enterprise specialty.
+// Slugs kept stable so existing /services/* URLs don't break.
 
 export interface Offering {
   title: string;
@@ -22,10 +18,44 @@ export interface Service {
 
 export const services: Service[] = [
   {
-    slug: 'wordpress-development',
+    slug: 'ai-integration',
     n: '01',
-    title: 'WordPress & Web Development',
-    tagline: 'Custom builds and client platforms that hold up under real traffic.',
+    title: 'Full-Stack Web Development',
+    tagline: 'From database to interface — production apps, not mockups.',
+    chips: ['React', 'TypeScript', 'Node.js', 'Laravel', 'PostgreSQL'],
+    workType: 'ai',
+    offerings: [
+      {
+        title: 'Custom web apps',
+        desc: 'React + TypeScript frontends backed by Node.js or Laravel APIs — registration, dashboards, admin workflows.',
+      },
+      {
+        title: 'REST APIs & integrations',
+        desc: 'Auth, roles, payments via Stripe, email via SendGrid and third-party services wired cleanly.',
+      },
+      {
+        title: 'PostgreSQL & MySQL',
+        desc: 'Schema design, queries and reporting for real operational data — 6,000+ check-ins, 18,000+ learners.',
+      },
+      {
+        title: 'Event ops systems',
+        desc: 'QR check-in straight to on-site printers — badge time cut from ~8s to under 2s per attendee.',
+      },
+      {
+        title: 'AI-assisted delivery',
+        desc: 'Replit and OpenCode workflows with agents, guardrails and a clearly defined job — faster without slop.',
+      },
+      {
+        title: 'Deploy, test & handover',
+        desc: 'Git version control, hosting setup, testing and validation before anything reaches production.',
+      },
+    ],
+  },
+  {
+    slug: 'wordpress-development',
+    n: '02',
+    title: 'WordPress & Enterprise Sites',
+    tagline: '20+ sites that hold up under real traffic and client teams.',
     chips: ['WordPress', 'Breakdance', 'Elementor Pro', 'Divi', 'PHP', 'MySQL'],
     workType: 'wordpress',
     offerings: [
@@ -57,7 +87,7 @@ export const services: Service[] = [
   },
   {
     slug: 'ui-ux-design',
-    n: '02',
+    n: '03',
     title: 'UI/UX Design',
     tagline: 'Interfaces that are easy to use, look clean, and work on every screen.',
     chips: ['Figma', 'Affinity', 'Photoshop', 'Illustrator'],
@@ -86,40 +116,6 @@ export const services: Service[] = [
       {
         title: 'Video & social edits',
         desc: 'Short-form edits for launches and campaigns in Premiere Pro and CapCut.',
-      },
-    ],
-  },
-  {
-    slug: 'ai-integration',
-    n: '03',
-    title: 'AI Integration',
-    tagline: 'Practical AI and modern tooling that ships real products — not demos.',
-    chips: ['Replit', 'OpenCode', 'Node.js', 'PostgreSQL'],
-    workType: 'ai',
-    offerings: [
-      {
-        title: 'AI-assisted development',
-        desc: 'Using Replit and OpenCode to architect, build and ship custom web apps faster.',
-      },
-      {
-        title: 'Full-stack apps',
-        desc: 'From database to interface — I build and ship the whole thing, not just a front-end mockup.',
-      },
-      {
-        title: 'LLM agents & prompting',
-        desc: 'Task-specific agents with tools, guardrails and a clearly defined job.',
-      },
-      {
-        title: 'Workflow automation',
-        desc: 'Repetitive internal steps handed to reliable, monitored automation.',
-      },
-      {
-        title: 'API integrations',
-        desc: 'AI and third-party APIs wired safely into production.',
-      },
-      {
-        title: 'Event & print automation',
-        desc: 'QR check-in straight to on-site thermal printers, with payments and email notifications.',
       },
     ],
   },

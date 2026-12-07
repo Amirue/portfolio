@@ -294,7 +294,14 @@ Pen.dev's work was left uncommitted in the tree; reviewed, verified, committed h
   (casing/island/homebar/crisp QR) wraps above printer (lid/LED/slot all visible), FEN quiz + XP ring
   full-width, cert reveals in place. Accordion one-open-at-a-time confirmed. No push/deploy.
 
+- V8 UI/UX proof (2026-12-07): user added flexi-parking-app tagged uiux in live WP. Build 16 pages PASS (was 15); /work/flexi-parking-app/ exists, UI/UX service now shows Selected work, work index lists it with UI/UX filter.
+- V8 P2 (2026-12-07): bench__also footnote under Workbench (Flutter · Supabase · Vue.js · Python · Git) + CSS. Build 16 pages PASS, verified in dist.
+- V8 leftovers (2026-12-07): hero kicker FULL-STACK WEB DEVELOPER above I BUILD + CSS; gallery SEO demoted WordCamp (studio sessions, trips, WordCamp KL…). Build 16 pages PASS, verified in dist.
 ## Next
+- V8 (2026-12-07): session renamed Portfolio V8. Direction locked: Full Stack Web Developer headline, outcome stats, Full Stack first. Full copy deck proposed, implementation on hold per user (proposal only) EXCEPT workbench — done.
+- V8 workbench (`src/data/toolbox.ts`): reordered Frontend → Backend → CMS & WordPress → AI → UI/UX; tools now React/TypeScript/JavaScript, Node.js/Laravel/PostgreSQL, Breakdance/Divi/Elementor, OpenCode/Replit/Antigravity, Figma/Affinity/Photoshop. WP stays top proof (v90) but no longer leads. Build 15 pages PASS.
+- V8 full deck IMPLEMENTED (2026-12-07, user-approved): index hero/ticker/stats/about/capabilities/path/life-ticker, Base SEO + jobTitle, services reorder (Full-Stack 01 / WP Enterprise 02 / UIUX 03, slugs stable), work index desc + marquee. Build 15 pages PASS, dist verified (Full Stack title, 4 outcome stats, Full-Stack card, WP Enterprise escaped, EVENT OPS).
+- V8 radar reshape (2026-12-07, user graph): BACKEND 62 (lowest) / FRONTEND 70 (2nd lowest) / AI 82 = UIUX 82 / WORDPRESS 90 (near-full per user). Build 15 pages PASS.
 - ALL previously-open "do NOT guess" decisions are now resolved (contact email, socials incl. GitHub,
   Ask AI / UX Pathfinder, resume, work slugs). No open items remain.
 - PHASE3 §5 closing/footer heights now match. About (WFacts/Process) + Toolbox (3x5) already built by design agent.

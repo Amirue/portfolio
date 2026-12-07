@@ -13,10 +13,10 @@ import { axes } from '../data/toolbox';
 // Replaces the old top marquee ticker — same copy, cycled one phrase at a time in
 // the hero instead of scrolling across the navbar.
 const tickerPhrases = [
-  'WordPress & custom web builds',
-  'UI/UX that ships',
-  'AI-assisted development',
-  'Design that holds up in production',
+  'Full-stack web apps that ship',
+  'React · Laravel · Node · PostgreSQL',
+  'WordPress at enterprise scale',
+  'Event ops + e-learning in production',
   'Based in Kuala Lumpur',
   'Open to new work',
   'Details matter',
@@ -39,30 +39,30 @@ const workRange = featuredYears.length ? `${Math.min(...featuredYears)}—${Math
 
 // ── Static copy (declared here so a CPT swap later is a one-line change) ──
 const stats = [
-  { n: '03', label: 'YEARS IN WORDPRESS' },
-  { n: '20+', label: 'WEBSITES PUBLISHED' },
-  { n: '80K', label: 'EMAILS HANDLED' },
-  { n: '10+', label: 'EVENTS DELIVERED' },
+  { n: '02+', label: 'YEARS SHIPPING PRODUCTION' },
+  { n: '20+', label: 'PRODUCTION SITES & APPS SHIPPED' },
+  { n: '6K+', label: 'EVENT CHECK-INS POWERED' },
+  { n: '18K+', label: 'LEARNERS SERVED' },
 ];
 
 const capabilities = [
   {
     n: '01',
-    title: 'UI/UX Design',
-    desc: 'Interfaces that are easy to use, look clean, and hold up on every screen.',
-    items: ['Design systems in Figma', 'Wireframes & prototypes', 'Affinity · Photoshop · Illustrator', 'Accessibility (WCAG AA)'],
+    title: 'Full-Stack Web Apps',
+    desc: 'From database to interface — production apps, not mockups.',
+    items: ['React + TypeScript', 'Node.js & Laravel APIs', 'PostgreSQL & MySQL', 'REST, auth & third-party integrations'],
   },
   {
     n: '02',
-    title: 'WordPress & Web Development',
-    desc: 'Custom builds and client platforms that survive real traffic.',
-    items: ['Breakdance, Elementor Pro & Divi', 'HTML, CSS, JavaScript, PHP, MySQL', 'cPanel, WHM & Cloudflare', 'SendGrid & Stripe integrations'],
+    title: 'WordPress & Enterprise Sites',
+    desc: '20+ sites that survive real traffic and client teams.',
+    items: ['Breakdance, Elementor Pro & Divi', 'Custom themes, CPTs & PHP', 'cPanel, WHM & Cloudflare', 'Stripe & SendGrid integrations'],
   },
   {
     n: '03',
-    title: 'AI-Assisted Development',
-    desc: 'Practical AI and modern tooling that gets working software out faster.',
-    items: ['Replit & OpenCode', 'Node.js & PostgreSQL', 'LLM agents & prompting', 'Workflow automation'],
+    title: 'UI/UX & AI-Assisted Delivery',
+    desc: 'Figma systems + AI tooling that ships faster.',
+    items: ['Design systems in Figma', 'Wireframes & prototypes', 'Replit & OpenCode', 'LLM agents & workflow automation'],
   },
 ];
 
@@ -71,7 +71,7 @@ const path = [
   { y: '2022', k: 'EXPERIENCE', t: 'Orchestra Instructor', d: 'Taught woodwind and ran rehearsals at SM Sains Raja Tun Azlan Shah — including state-level performances.', x: ['Gold Award', '3rd Place SBP WOC'], img: 'https://wp.amiruan.site/wp-content/uploads/2026/10/orchestra.png' },
   { y: '2023', k: 'EXPERIENCE', t: 'Web Designer & Developer — Internship', d: 'At Laman7, Shah Alam, shipped client sites — Theta Edge, Sime Darby Energy Solutions, AEON — and design systems in Figma.', x: ['UI/UX', 'Wireframing', 'WordPress', 'Figma'], img: 'https://wp.amiruan.site/wp-content/uploads/2026/10/intern.png' },
   { y: '2024', k: 'EDUCATION', t: 'Graduated — CGPA 3.80', d: 'First Class honours and Dean\u2019s List for seven semesters. Delivered the student representative address (Ucapan Wakil Pelajar) at the graduation ceremony. Final year project: Sembang Kamus, an AI chatbot for DBP\u2019s dictionary.', x: ['Dean\u2019s List'], img: 'https://wp.amiruan.site/wp-content/uploads/2026/10/grad.png' },
-  { y: '2024', k: 'EXPERIENCE', t: 'Junior Web Developer & Designer', d: 'At Light Up 7, Kuala Lumpur — client WordPress platforms (Bank Negara Malaysia, FENetwork, PETRONAS/TFM), an event badge-printing system, and a 20,000-student e-learning platform. Ran on-site registration for 6,000+ attendees.', x: ['WordPress', 'Node.js', 'AI Integration', 'Email / SendGrid', 'Server / cPanel', 'Event Registration'], img: 'https://wp.amiruan.site/wp-content/uploads/2026/10/lu7.png' },
+  { y: '2024', k: 'EXPERIENCE', t: 'Junior Web Developer & Designer', d: 'At Light Up 7, Kuala Lumpur — 20+ enterprise WordPress sites (Bank Negara Malaysia, FENetwork, PETRONAS/TFM) plus custom ops builds: an event badge-printing system and an 18,000-student e-learning platform. Ran on-site registration for 6,000+ attendees.', x: ['Full-Stack', 'React', 'Laravel', 'WordPress', 'Event Ops', 'E-learning'], img: 'https://wp.amiruan.site/wp-content/uploads/2026/10/lu7.png' },
   { y: '2025', k: 'EXPERIENCE', t: 'Freelance Chess Coach', d: 'Coaching youth players in tactical strategy, opening theory and post-game analysis at XChess Academy, online.', x: ['XChess Academy'], img: 'https://wp.amiruan.site/wp-content/uploads/2026/10/chess.png' },
   { y: 'NEXT', k: 'OPEN', t: 'Your team?', d: 'Currently open to new work. Maybe the next line on this list is with you.', x: ["Let's talk"], img: 'https://wp.amiruan.site/wp-content/uploads/2026/10/next.png' },
 ];
@@ -99,7 +99,7 @@ const lifePhotos = featuredPhotos.length
   : ['/assets/images/wc-1.jpg', '/assets/images/wc-3.jpg', '/assets/images/wc-2.jpg', '/assets/images/hero-1.png'];
 ---
 
-<Base title="Amiruan — Web Developer & Designer | WordPress & AI-Assisted" description="Kuala Lumpur web developer and designer building production WordPress sites and custom web apps, with AI-assisted development." current="">
+<Base title="Amiruan — Full Stack Web Developer | React, Laravel & WordPress" description="Full Stack Web Developer in Kuala Lumpur building production web apps and enterprise sites — React, Node.js, Laravel, PostgreSQL and WordPress at scale." current="">
 
   <!-- 02 Hero -->
   <section class="hero">
@@ -112,7 +112,7 @@ const lifePhotos = featuredPhotos.length
         {[0,1,2,3,4,5].map(() => <span>// WEB DEVELOPER</span>)}
       </div></div>
       <div class="hero__row marquee"><div class="marquee__track hero__track hero__track--r">
-        {[0,1,2,3,4,5].map(() => <span class="hero__outline">UI/UX · WORDPRESS · AI INTEGRATION · CREATIVE</span>)}
+        {[0,1,2,3,4,5].map(() => <span class="hero__outline">FULL-STACK · REACT · LARAVEL · WORDPRESS</span>)}
       </div></div>
       <div class="hero__row marquee"><div class="marquee__track hero__track hero__track--l">
         {[0,1,2,3,4,5].map(() => <span>// WEB DESIGN</span>)}
@@ -135,6 +135,7 @@ const lifePhotos = featuredPhotos.length
       <span class="hero__frame" aria-hidden="true"></span>
       <span class="hero__bar" aria-hidden="true"></span>
       <h1 class="hero__title">
+        <span class="hero__kicker">FULL-STACK WEB DEVELOPER</span>
         <span>I BUILD</span>{' '}
         <span>DIGITAL</span>{' '}
         <span class="hero__title-c">EXPERIENCES</span>
@@ -175,8 +176,8 @@ const lifePhotos = featuredPhotos.length
           <p class="reveal who__note">Currently taking on freelance work and open to full-time roles. Usually reply within a day.</p>
         </div>
         <div class="who__right">
-          <p class="reveal t-body">I am a web developer and designer from Kuala Lumpur with a Software Engineering degree from UTM. I build production websites — mostly on WordPress — and I care how they look as much as how they run.</p>
-          <p class="reveal t-body">Day to day I do everything from client site maintenance to shipping custom products: an automated badge-printing system for live events, an e-learning platform used by more than 20,000 students, and the design systems behind them. I work in Figma, build with WordPress and modern JavaScript, and lean on AI tooling where it genuinely speeds things up.</p>
+          <p class="reveal t-body">I am a Full Stack Web Developer in Kuala Lumpur with a Software Engineering degree from UTM (First Class). I build and maintain production web apps and enterprise sites — JavaScript / React / Node, PHP / Laravel, PostgreSQL / MySQL, REST APIs and WordPress.</p>
+          <p class="reveal t-body">Day to day: 20+ enterprise WordPress sites (Bank Negara Malaysia, FENetwork, PETRONAS / Teach For Malaysia) plus custom ops systems — MyEventQR registration with QR check-in and auto badge printing (10+ events, 6,000+ attendees, 8s to under 2s per badge), and FEN Learn quizzes, progress tracking and certs for 18,000+ learners. Hosting, DNS / SSL, payments and email wired end to end.</p>
           <p class="reveal t-body">Off the clock I read about typography, play chess, and poke at whatever new tool caught my eye. I care about the small details that make software feel like someone actually thought about the person using it.</p>
         </div>
       </div>
@@ -390,6 +391,7 @@ const lifePhotos = featuredPhotos.length
           )))}
         </div>
       </div>
+      <p class="bench__also reveal">Also in the resume: Flutter · Supabase · Vue.js · Python · Git — the grid shows the sharp edge, the PDF has the long tail.</p>
     </div>
   </section>
 
@@ -410,7 +412,7 @@ const lifePhotos = featuredPhotos.length
     </div>
     <div class="life__ticker marquee mt">
       <div class="marquee__track life__ttrack">
-        {[0,1,2,3,4,5].map(() => <span>// 2025 — 2026 · 24 PHOTOS · WORDCAMP KL · STUDIO DAYS · TRIPS ·</span>)}
+        {[0,1,2,3,4,5].map(() => <span>// 2025 — 2026 · BUILDS · EVENTS · STUDIO DAYS · TRIPS ·</span>)}
       </div>
     </div>
   </section>
@@ -468,6 +470,7 @@ const lifePhotos = featuredPhotos.length
   .hero__title { position: absolute; left: 6.25%; top: 66%; display: flex; flex-direction: column;
     font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 36px;
     letter-spacing: -0.01em; color: #fff; }
+  .hero__kicker { font-family: var(--font-mono); font-weight: 400; font-size: 10px; line-height: 1; letter-spacing: 2px; color: var(--accent-blue); margin-bottom: 8px; }
   .hero__title-c { color: var(--accent); }
 
   .hero__hud { position: absolute; font-family: var(--font-mono); font-size: 10px; letter-spacing: 1px; color: var(--accent-blue); }
@@ -742,6 +745,7 @@ const lifePhotos = featuredPhotos.length
   /* Radar left (480), tools right at ~60% as a 3x5 grid — one axis per row. */
   .toolbox { padding: 160px 0; }
   .bench__sub { font-family: var(--font-body); font-size: 15px; line-height: 1.55; color: var(--dim-d); width: 400px; max-width: 100%; }
+  .bench__also { margin-top: 20px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 1px; color: var(--dim-d); }
   .bench { display: grid; grid-template-columns: 480px 1fr; gap: 48px; align-items: start; margin-top: 8px; }
   .bench__radar { display: flex; flex-direction: column; gap: 24px; }
   .bench__radar svg { width: 100%; height: auto; }
