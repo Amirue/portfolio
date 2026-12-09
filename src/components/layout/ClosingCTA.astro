@@ -2,10 +2,9 @@
 import Marquee from './Marquee.astro';
 
 interface Props {
-  email?: string;
   ctaHref?: string;
 }
-const { email = 'amiruan12@gmail.com', ctaHref = '/contact' } = Astro.props;
+const { ctaHref = '/contact' } = Astro.props;
 ---
 
 <section class="closing">
@@ -19,13 +18,13 @@ const { email = 'amiruan12@gmail.com', ctaHref = '/contact' } = Astro.props;
     <div class="closing__row">
       <div class="closing__left">
         <span class="closing__kicker">GOT A PROJECT IN MIND?</span>
-        <span class="closing__note">Currently open to new work. Usually reply within a day.</span>
+        <span class="closing__note">Currently open to new work. Contact details available on request.</span>
       </div>
       <a href={ctaHref} class="closing__cta">SAY HELLO →</a>
     </div>
   </div>
 
-  <Marquee text={`// LET'S TALK · ${email} · OPEN TO WORK ·`} variant="closing" active />
+  <Marquee text="// OPEN TO WORK · FULL-STACK WEB DEVELOPER ·" variant="closing" active />
 </section>
 
 <style>
